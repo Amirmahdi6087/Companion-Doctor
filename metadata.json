@@ -1,0 +1,7 @@
+{
+  "name": "Verdant Health",
+  "description": "A holistic health and wellness companion focused on stability, recovery tracking, and local care connections.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
